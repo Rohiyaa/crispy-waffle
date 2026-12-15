@@ -101,7 +101,7 @@ This starts FastAPI on `http://127.0.0.1:8765` (or the next free port) and autom
    - Select multiple project cards with checkboxes (or **Select All**) for **Delete Selected (N)**, delete a single card directly, or clear everything via **Delete All**.
    - Writes to `projects.json` atomically to prevent file corruption.
 3. **Import from GitHub (Duplicate-Safe Review & Edit)**
-   - Enter a GitHub username (e.g., `RohitSingh-04`), profile URL, or single repository URL (plus optional Personal Access Token).
+   - Enter a GitHub username (e.g., `Rohiyaa`), profile URL, or single repository URL (plus optional Personal Access Token).
    - Repositories already present in `projects.json` are marked **`Already Added`** with a lock icon and disabled so they cannot be imported again (with an optional **Hide Already Added** toggle).
    - Mark new repositories to **Keep**, edit their details right inside the modal before adding, and import in one batch.
 
@@ -118,7 +118,7 @@ Each entry in `projects.json` follows this structure:
     "desc": "End-to-end distributed music streaming web application...",
     "on-git": true,
     "is_deployed": true,
-    "git_url": "https://github.com/RohitSingh-04",
+    "git_url": "https://github.com/Rohiyaa",
     "deployement_url": "https://rohiyaa.pythonanywhere.com/",
     "icon_url": "",
     "is_archived": false
