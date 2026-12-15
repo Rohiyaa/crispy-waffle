@@ -229,5 +229,16 @@
         "deployement_url": "",
         "icon_url": "https://img.icons8.com/?size=100&id=12898&format=png&color=000000",
         "is_archived": true
+    },
+    {
+        "id": 22,
+        "project-name": "rsos-lock",
+        "desc": "Lightweight OLED-dark Android 12 (API 31) gatekeeper lock screen for rooted LineageOS/RSOS ROMs with native lock set to None—keeps Tailscale, SSH, and Termux running from boot.",
+        "on-git": true,
+        "is_deployed": false,
+        "git_url": "https://github.com/Rohiyaa/rsos-lock",
+        "deployement_url": "",
+        "icon_url": "https://github.com/Rohiyaa/rsos-lock/blob/main/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp",
+        "is_archived": false
     }
 ]
