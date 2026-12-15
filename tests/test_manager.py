@@ -165,17 +165,17 @@ def test_unique_id_enforcement(tmp_path: Path) -> None:
 
 
 def test_parse_github_target() -> None:
-    assert parse_github_target("RohitSingh-04") == ("RohitSingh-04", None)
-    assert parse_github_target("https://github.com/RohitSingh-04") == (
-        "RohitSingh-04",
+    assert parse_github_target("Rohiyaa") == ("Rohiyaa", None)
+    assert parse_github_target("https://github.com/Rohiyaa") == (
+        "Rohiyaa",
         None,
     )
-    assert parse_github_target("https://github.com/RohitSingh-04/musivan.git") == (
-        "RohitSingh-04",
+    assert parse_github_target("https://github.com/Rohiyaa/musivan.git") == (
+        "Rohiyaa",
         "musivan",
     )
-    assert parse_github_target("RohitSingh-04/musivan") == (
-        "RohitSingh-04",
+    assert parse_github_target("Rohiyaa/musivan") == (
+        "Rohiyaa",
         "musivan",
     )
 
@@ -187,7 +187,7 @@ def test_fetch_github_candidates_marks_existing_and_normalizes(tmp_path: Path) -
             project_name="Existing Repo",
             desc="Already here",
             on_git=True,
-            git_url="https://github.com/RohitSingh-04/existing-repo",
+            git_url="https://github.com/Rohiyaa/existing-repo",
         ),
         json_file,
     )
@@ -199,7 +199,7 @@ def test_fetch_github_candidates_marks_existing_and_normalizes(tmp_path: Path) -
         {
             "name": "existing-repo",
             "description": "Already here",
-            "html_url": "https://github.com/RohitSingh-04/existing-repo",
+            "html_url": "https://github.com/Rohiyaa/existing-repo",
             "homepage": "",
             "language": "Python",
             "stargazers_count": 5,
@@ -209,7 +209,7 @@ def test_fetch_github_candidates_marks_existing_and_normalizes(tmp_path: Path) -
         {
             "name": "new-repo",
             "description": None,
-            "html_url": "https://github.com/RohitSingh-04/new-repo",
+            "html_url": "https://github.com/Rohiyaa/new-repo",
             "homepage": "demo.example.com",
             "language": "JavaScript",
             "stargazers_count": 12,
@@ -219,7 +219,7 @@ def test_fetch_github_candidates_marks_existing_and_normalizes(tmp_path: Path) -
         {
             "name": "forked-repo",
             "description": "A fork",
-            "html_url": "https://github.com/RohitSingh-04/forked-repo",
+            "html_url": "https://github.com/Rohiyaa/forked-repo",
             "homepage": "",
             "language": "Go",
             "stargazers_count": 1,
@@ -230,7 +230,7 @@ def test_fetch_github_candidates_marks_existing_and_normalizes(tmp_path: Path) -
 
     with patch("ProjectHandler.import_git.requests.get", return_value=mock_response):
         candidates = fetch_github_candidates(
-            "RohitSingh-04", include_forks=False, json_path=json_file
+            "Rohiyaa", include_forks=False, json_path=json_file
         )
 
     assert len(candidates) == 2
@@ -282,7 +282,7 @@ def test_fastapi_endpoints_and_ui_serving(tmp_path: Path) -> None:
             "project-name": "One",
             "desc": "Desc 1",
             "on-git": True,
-            "git_url": "https://github.com/RohitSingh-04/one",
+            "git_url": "https://github.com/Rohiyaa/one",
         },
     )
     assert r1.status_code == 201
@@ -316,7 +316,7 @@ def test_fastapi_endpoints_and_ui_serving(tmp_path: Path) -> None:
                 {
                     "project-name": "one-updated",
                     "on-git": True,
-                    "git_url": "https://github.com/RohitSingh-04/one",
+                    "git_url": "https://github.com/Rohiyaa/one",
                 }
             ]
         },
