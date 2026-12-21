@@ -240,5 +240,16 @@
         "deployement_url": "",
         "icon_url": "https://github.com/Rohiyaa/rsos-lock/blob/main/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp",
         "is_archived": false
+    },
+    {
+        "id": 23,
+        "project-name": "DaddyPDF",
+        "desc": "Free, privacy-first browser-based PDF utility to merge, split, reorder, compress PDFs, and convert DOCX or images to PDF — zero server uploads.",
+        "on-git": true,
+        "is_deployed": true,
+        "git_url": "https://github.com/Rohiyaa/DaddyPDF",
+        "deployement_url": "https://daddypdf.rohiyaa.tech",
+        "icon_url": "https://github.com/Rohiyaa/DaddyPDF/blob/main/assets/icons/icon-192.png",
+        "is_archived": false
     }
 ]
