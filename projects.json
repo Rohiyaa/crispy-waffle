@@ -155,6 +155,28 @@
     },
     {
         "id": 15,
+        "project-name": "Rakhi-Makeover-Certificate-Verification",
+        "desc": "Official certificate verification portal and QR-backed registry for Rakhi's Makeover. Verify authentic issued certificates.",
+        "on-git": true,
+        "is_deployed": true,
+        "git_url": "https://github.com/Rohiyaa/Rakhi-Makeover-Certificate-Verification",
+        "deployement_url": "https://rohiyaa.github.io/Rakhi-Makeover-Certificate-Verification/",
+        "icon_url": "https://rohiyaa.github.io/Rakhi-Makeover-Certificate-Verification/assets/emblem.png",
+        "is_archived": false
+    },
+    {
+        "id": 16,
+        "project-name": "DaddyPDF",
+        "desc": "Free, privacy-first browser-based PDF utility to merge, split, reorder, compress PDFs, and convert DOCX or images to PDF — zero server uploads.",
+        "on-git": true,
+        "is_deployed": true,
+        "git_url": "https://github.com/Rohiyaa/DaddyPDF",
+        "deployement_url": "https://daddypdf.rohiyaa.tech",
+        "icon_url": "https://github.com/Rohiyaa/DaddyPDF/blob/main/assets/icons/icon-192.png",
+        "is_archived": false
+    },
+    {
+        "id": 17,
         "project-name": "AI-Resume-Builder",
         "desc": "An AI-powered resume generator that transforms your skills, experience, and career goals into professional, ATS-friendly resumes. Generate, customize, and refine resumes with AI to create compelling, job-ready profiles.",
         "on-git": true,
@@ -165,7 +187,7 @@
         "is_archived": false
     },
     {
-        "id": 16,
+        "id": 18,
         "project-name": "termux-self-hosting-guides",
         "desc": "Guides for self-hosting Django apps on Android (RSOS) with Termux, Gunicorn, Nginx, Cloudflare Tunnel, and MuxPilot.",
         "on-git": true,
@@ -176,7 +198,7 @@
         "is_archived": false
     },
     {
-        "id": 17,
+        "id": 19,
         "project-name": "GEU-LMS-Automation",
         "desc": "a Chrome Extension which helps to play videos without interruptions and carry on making notes.",
         "on-git": true,
@@ -187,7 +209,7 @@
         "is_archived": false
     },
     {
-        "id": 18,
+        "id": 20,
         "project-name": "Reverse-Engineer-Vibe-Coding",
         "desc": "An AI-powered reverse engineering projects after analyzes existing codebases uncovering their architecture, implementation details, and underlying design decisions, helping users to get the apps without paying.",
         "on-git": true,
@@ -198,7 +220,7 @@
         "is_archived": false
     },
     {
-        "id": 19,
+        "id": 21,
         "project-name": "Magisk-Installer",
         "desc": "RSOS-Utility: Android Service for listening Boot and install the Magisk appropriate version for onclite Device",
         "on-git": true,
@@ -209,7 +231,7 @@
         "is_archived": false
     },
     {
-        "id": 20,
+        "id": 22,
         "project-name": "PortfolioBuilder",
         "desc": "",
         "on-git": true,
@@ -220,7 +242,7 @@
         "is_archived": true
     },
     {
-        "id": 21,
+        "id": 23,
         "project-name": "Grocery_Management",
         "desc": "",
         "on-git": true,
@@ -231,7 +253,7 @@
         "is_archived": true
     },
     {
-        "id": 22,
+        "id": 24,
         "project-name": "rsos-lock",
         "desc": "Lightweight OLED-dark Android 12 (API 31) gatekeeper lock screen for rooted LineageOS/RSOS ROMs with native lock set to None—keeps Tailscale, SSH, and Termux running from boot.",
         "on-git": true,
@@ -242,14 +264,14 @@
         "is_archived": false
     },
     {
-        "id": 23,
-        "project-name": "DaddyPDF",
-        "desc": "Free, privacy-first browser-based PDF utility to merge, split, reorder, compress PDFs, and convert DOCX or images to PDF — zero server uploads.",
+        "id": 25,
+        "project-name": "PhoneBridge",
+        "desc": "On-demand Android ContentProvider IPC bridge that lets Termux use Telephony Services",
         "on-git": true,
-        "is_deployed": true,
-        "git_url": "https://github.com/Rohiyaa/DaddyPDF",
-        "deployement_url": "https://daddypdf.rohiyaa.tech",
-        "icon_url": "https://github.com/Rohiyaa/DaddyPDF/blob/main/assets/icons/icon-192.png",
+        "is_deployed": false,
+        "git_url": "https://github.com/Rohiyaa/PhoneBridge",
+        "deployement_url": "",
+        "icon_url": "https://github.com/Rohiyaa/PhoneBridge/blob/main/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp",
         "is_archived": false
     }
 ]
