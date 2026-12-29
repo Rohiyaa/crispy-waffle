@@ -273,5 +273,27 @@
         "deployement_url": "",
         "icon_url": "https://github.com/Rohiyaa/PhoneBridge/blob/main/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp",
         "is_archived": false
+    },
+    {
+        "id": 26,
+        "project-name": "IP-Camera",
+        "desc": "Self-hosted Android IP camera with a dark web console, low-bandwidth IMA-ADPCM two-way audio, local HTTPS, Tailscale support, and Termux scripts.",
+        "on-git": true,
+        "is_deployed": false,
+        "git_url": "https://github.com/Rohiyaa/IP-Camera",
+        "deployement_url": "",
+        "icon_url": "https://github.com/Rohiyaa/IP-Camera/blob/main/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp",
+        "is_archived": false
+    },
+    {
+        "id": 27,
+        "project-name": "IP-Camera-Client",
+        "desc": "Android companion client for @rohiyaa/IP-Camera — fast port 4444 LAN & Tailscale discovery, manual IP:port entry, self-signed SSL bypass, HTTP auth login, and fullscreen live video.",
+        "on-git": true,
+        "is_deployed": false,
+        "git_url": "https://github.com/Rohiyaa/IP-Camera-Client",
+        "deployement_url": "",
+        "icon_url": "https://github.com/Rohiyaa/IP-Camera-Client/blob/main/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp",
+        "is_archived": false
     }
 ]
